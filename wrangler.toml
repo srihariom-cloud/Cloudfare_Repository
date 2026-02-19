@@ -1,0 +1,9 @@
+name = "trade-with-us"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[site]
+bucket = "./public"
+
+# Set ANTHROPIC_API_KEY via: wrangler secret put ANTHROPIC_API_KEY
+# Or in Cloudflare dashboard: Workers → trade-with-us → Settings → Variables
